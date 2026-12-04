@@ -26,6 +26,7 @@ The original scan is stored locally under `originals/` and excluded from Git. It
 | Case | Church and place | Year | Current status |
 | --- | --- | --- | --- |
 | [37.13.165](records/0037_13_0165/) | Kazan Church on Peresyp, Odesa | 1890 (some birth entries are dated late 1889) | Progress ledger reaches the final PDF frame, 232/232. Birth and marriage tables are present; the death section still needs transcription. |
+| [37.13.127](records/0037_13_0127/) | Ascension Church on Slobodka, Romanovka, Odesa | 1888 | The 62-page PDF scan has been reviewed through its final leaf. Partial death transcription is underway: 48 rows are saved, all marked `needs_review`; the final summary lists 75 deaths (32 male, 43 female). The death register is not fully transcribed. |
 | [37.13.135](records/0037_13_0135/) | Trinity Church, Odesa (dedication wording should be checked against the title page) | 1888 | Progress ledger reaches 246/246 frames. Preliminary birth, marriage and death rows are saved. |
 | [37.13.128](records/0037_13_0128/) | St. Michael Church on Moldavanka, Odesa | 1888 | The PDF scan pass reached its final frame: 415/415. Death entries are transcribed through frame 367; frames 370–412 are logged but still need full visual review and record transcription. The year-end summary records 208 deaths (110 male, 98 female); frame 415 is the archival certification sheet. |
 
@@ -61,6 +62,7 @@ When proposing a correction, include the CSV row or case number, DjVu frame, pri
 | Справа | Церква й місцевість | Рік | Поточний стан |
 | --- | --- | --- | --- |
 | [37.13.165](records/0037_13_0165/) | Казанська церква на Пересипу, Одеса | 1890 (частина записів про народження датована кінцем 1889 року) | Журнал обробки доходить до останнього кадру PDF: 232/232. Таблиці народжень і шлюбів є; розділ смертей ще потрібно транскрибувати. |
+| [37.13.127](records/0037_13_0127/) | Вознесенська церква на Слобідці, Романівка, Одеса | 1888 | PDF із 62 сторінок переглянуто до останнього аркуша. Розпочато часткову транскрипцію смертей: збережено 48 часткових рядків, усі позначені `needs_review`; у підсумковій відомості вказано 75 померлих (32 чоловіки, 43 жінки). Транскрипція розділу смертей ще не завершена. |
 | [37.13.135](records/0037_13_0135/) | Троїцька церква, Одеса (написання назви слід звірити з титульним аркушем) | 1888 | Журнал обробки доходить до 246/246 кадрів. Збережені попередні рядки народжень, шлюбів і смертей. |
 | [37.13.128](records/0037_13_0128/) | Михайлівська церква на Молдаванці, Одеса | 1888 | Перегляд PDF дійшов до останнього кадру: 415/415. Записи про смерті транскрибовані до кадру 367; кадри 370–412 занесені до журналу, але ще потребують повного візуального перегляду й транскрипції записів. У річній статистиці зазначено 208 померлих (110 чоловіків, 98 жінок); кадр 415 — архівний аркуш засвідчення справи. |
 
