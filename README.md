@@ -21,6 +21,16 @@ The project is volunteer-run and non-commercial. It preserves archival reference
 
 The original scan is stored locally under `originals/` and excluded from Git. Its filename, official links and SHA-256 checksum are recorded in [`sources.csv`](sources.csv). The transcription preserves archival wording, case numbers, dates, leaf counts, annotations and uncertain readings where legible. Review statuses describe the state of transcription review, not archival authenticity.
 
+### Inventory 13 metrical books
+
+| Case | Church and place | Year | Current status |
+| --- | --- | --- | --- |
+| [37.13.165](records/0037_13_0165/) | Kazan Church on Peresyp, Odesa | 1890 (some birth entries are dated late 1889) | Progress ledger reaches the final PDF frame, 232/232. Birth and marriage tables are present; the death section still needs transcription. |
+| [37.13.135](records/0037_13_0135/) | Trinity Church, Odesa (dedication wording should be checked against the title page) | 1888 | Progress ledger reaches 246/246 frames. Preliminary birth, marriage and death rows are saved. |
+| [37.13.128](records/0037_13_0128/) | St. Michael Church on Moldavanka, Odesa | 1888 | The PDF scan pass reached its final frame: 415/415. Death entries are transcribed through frame 367; frames 370–412 are logged but still need full visual review and record transcription. The year-end summary records 208 deaths (110 male, 98 female); frame 415 is the archival certification sheet. |
+
+These are working transcriptions, not verified indexes. All record tables contain uncertain readings that still need review; event dates may cross calendar years. See each case's CSV files and progress ledger for frame-level detail.
+
 ### Corrections and contributions
 
 When proposing a correction, include the CSV row or case number, DjVu frame, printed page or handwritten folio when available, and the reading visible in the scan. Preserve the original wording and mark uncertain readings rather than silently normalizing them. Do not add personal genealogies, unrelated scans or copyrighted material. Check the source citation and review status before reusing a transcription.
@@ -45,6 +55,16 @@ When proposing a correction, include the CSV row or case number, DjVu frame, pri
 | Статус | Первинну транскрипцію завершено: 103/103 кадри, 1 256 позицій опису. Рядки й кадри зі статусом `needs_review` ще потребують перевірки людиною. |
 
 Оригінальний скан зберігається локально в `originals/` і не додається до Git. Назва файлу, офіційні посилання та контрольна сума SHA-256 записані в [`sources.csv`](sources.csv). Транскрипція зберігає архівні формулювання, номери справ, дати, кількість аркушів, примітки та сумнівні прочитання, якщо їх можна розібрати. Статуси перевірки позначають стан роботи над транскрипцією, а не підтвердження автентичності документа.
+
+### Метричні книги опису 13
+
+| Справа | Церква й місцевість | Рік | Поточний стан |
+| --- | --- | --- | --- |
+| [37.13.165](records/0037_13_0165/) | Казанська церква на Пересипу, Одеса | 1890 (частина записів про народження датована кінцем 1889 року) | Журнал обробки доходить до останнього кадру PDF: 232/232. Таблиці народжень і шлюбів є; розділ смертей ще потрібно транскрибувати. |
+| [37.13.135](records/0037_13_0135/) | Троїцька церква, Одеса (написання назви слід звірити з титульним аркушем) | 1888 | Журнал обробки доходить до 246/246 кадрів. Збережені попередні рядки народжень, шлюбів і смертей. |
+| [37.13.128](records/0037_13_0128/) | Михайлівська церква на Молдаванці, Одеса | 1888 | Перегляд PDF дійшов до останнього кадру: 415/415. Записи про смерті транскрибовані до кадру 367; кадри 370–412 занесені до журналу, але ще потребують повного візуального перегляду й транскрипції записів. У річній статистиці зазначено 208 померлих (110 чоловіків, 98 жінок); кадр 415 — архівний аркуш засвідчення справи. |
+
+Це робочі транскрипції, а не перевірені покажчики. У таблицях є прочитання, які ще потребують перевірки; дати окремих подій можуть виходити за межі року, зазначеного для книги. Покадрові відомості є у CSV-файлах і журналах обробки кожної справи.
 
 ### Виправлення та внески
 
