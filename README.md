@@ -30,7 +30,7 @@ The original scan is stored locally under `originals/` and excluded from Git. It
 | [37.13.110](records/0037_13_0110/) | Church name pending confirmation | 1887–1890 (cover range; title page specifies 1887) | Unknown | Unknown | Local 289-page PDF registered and rendered to `.work/pdf-110/pages/`. Birth, marriage, death and structure CSVs and a 289-frame ledger are prepared. Initial transcription is saved for PDF pages 1–4 (11 birth entries); all readings remain `needs_review`. The church reading and source links are unverified. |
 | [37.13.127](records/0037_13_0127/) | Ascension Church on Slobodka, Romanovka, Odesa | 1888 | Unknown | Unknown | The 62-page PDF scan has been reviewed through its final leaf. Partial death transcription is underway: 48 rows are saved, all marked `needs_review`; the final summary lists 75 deaths (32 male, 43 female). The death register is not fully transcribed. |
 | [37.13.135](records/0037_13_0135/) | Greek Holy Trinity Church, Odesa | 1888 | Unknown | Ready for verification | All 246 frames are logged. The annual totals reconcile to 144 births, 2 conversions to Orthodoxy, 34 marriages and 72 deaths. Personal readings remain preliminary. |
-| [37.13.128](records/0037_13_0128/) | St. Michael Church on Moldavanka, Odesa | 1888 | Unknown | Unknown | The PDF scan pass reached its final frame: 415/415. Death entries are transcribed through frame 367; frames 370–412 are logged but still need full visual review and record transcription. The year-end summary records 208 deaths (110 male, 98 female); frame 415 is the archival certification sheet. |
+| [37.13.128](records/0037_13_0128/) | St. Michael Church on Moldavanka, Odesa | 1888 | Unknown | Ready for verification of available scans | The register has 459 of 463 baptism entries, 89 marriages, and 208 deaths in the tables. Four February baptism entries are on a spread missing from the available scans, between frames 39 and 40. |
 
 ### AI transcription report
 
@@ -46,7 +46,7 @@ Conversation and progress-ledger history show work on these inventory 13 sources
 | 37.13.110 | 289-page source prepared; initial transcription saved for pages 1–4 | Unknown | Unknown |
 | 37.13.127 | 62-page scan reviewed to its final leaf; partial death transcription | Unknown | Unknown |
 | 37.13.135 | 246/246 frames logged; 144 births, 2 conversions to Orthodoxy, 34 marriages and 72 deaths | Unknown | Ready for verification |
-| 37.13.128 | 415/415 frames scanned; death transcription saved through frame 367; later frames need transcription review | Unknown | Unknown |
+| 37.13.128 | 459/463 baptism entries, 89 marriages, and 208 deaths. Four February baptism entries await the missing spread. | Unknown | Ready for verification of available scans |
 
 These are working transcriptions, not verified indexes. All record tables contain uncertain readings that still need review; event dates may cross calendar years. See each case's CSV files and progress ledger for frame-level detail.
 
@@ -84,7 +84,7 @@ When proposing a correction, include the CSV row or case number, DjVu frame, pri
 | [37.13.110](records/0037_13_0110/) | Назва церкви потребує підтвердження | 1887–1890 (діапазон на обкладинці; у титулі зазначено 1887) | Невідомо | Невідомо | Зареєстровано локальний PDF на 289 сторінок і підготовлено `.work/pdf-110/pages/`. Створено CSV народжень, шлюбів, смертей і структури та журнал на 289 кадрів. Початкову транскрипцію збережено для сторінок PDF 1–4 (11 записів про народження); усі прочитання мають статус `needs_review`. Назва церкви й посилання ще не перевірені. |
 | [37.13.127](records/0037_13_0127/) | Вознесенська церква на Слобідці, Романівка, Одеса | 1888 | Невідомо | Невідомо | PDF із 62 сторінок переглянуто до останнього аркуша. Розпочато часткову транскрипцію смертей: збережено 48 часткових рядків, усі позначені `needs_review`; у підсумковій відомості вказано 75 померлих (32 чоловіки, 43 жінки). Транскрипція розділу смертей ще не завершена. |
 | [37.13.135](records/0037_13_0135/) | Грецька Свято-Троїцька церква, Одеса | 1888 | Невідомо | Готово до верифікації | Обліковано 246 кадрів. Із річною відомістю узгоджено 144 народження, 2 приєднання до православ’я, 34 шлюби та 72 смерті. Персональні прочитання потребують верифікації. |
-| [37.13.128](records/0037_13_0128/) | Михайлівська церква на Молдаванці, Одеса | 1888 | Невідомо | Невідомо | Перегляд PDF дійшов до останнього кадру: 415/415. Записи про смерті транскрибовані до кадру 367; кадри 370–412 занесені до журналу, але ще потребують повного візуального перегляду й транскрипції записів. У річній статистиці зазначено 208 померлих (110 чоловіків, 98 жінок); кадр 415 — архівний аркуш засвідчення справи. |
+| [37.13.128](records/0037_13_0128/) | Михайлівська церква на Молдаванці, Одеса | 1888 | Невідомо | Готово до верифікації за наявними сканами | У таблицях 459 із 463 записів про хрещення, 89 шлюбів і 208 смертей. Чотири лютневі записи про хрещення містяться на розвороті між кадрами 39 і 40, якого бракує в доступних сканах. |
 
 ### Звіт про використання ШІ
 
@@ -100,7 +100,7 @@ When proposing a correction, include the CSV row or case number, DjVu frame, pri
 | 37.13.110 | Підготовлено скан на 289 сторінок; початкову транскрипцію збережено для сторінок 1–4 | Невідомо |
 | 37.13.127 | Скан на 62 сторінки переглянуто до останнього аркуша; часткова транскрипція смертей | Невідомо |
 | 37.13.135 | Обліковано 246 кадрів. З річною відомістю узгоджено 144 народження, 2 приєднання до православ’я, 34 шлюби та 72 смерті. | Невідомо |
-| 37.13.128 | Проскановано 415/415 кадрів; записи про смерті збережено до кадру 367; пізніші кадри потребують перевірки й транскрипції | Невідомо |
+| 37.13.128 | 459 із 463 записів про хрещення, 89 шлюбів і 208 смертей. Для чотирьох лютневих записів потрібен відсутній розворот. | Невідомо | Готово до верифікації за наявними сканами |
 
 Це робочі транскрипції, а не перевірені покажчики. У таблицях є прочитання, які ще потребують перевірки; дати окремих подій можуть виходити за межі року, зазначеного для книги. Покадрові відомості є у CSV-файлах і журналах обробки кожної справи.
 
