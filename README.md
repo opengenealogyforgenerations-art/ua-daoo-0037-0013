@@ -16,8 +16,8 @@ The project is volunteer-run and non-commercial. It preserves archival reference
 | Fond / inventory | 37 / 13 |
 | Original scan | [Download the DjVu scan from DAOO](https://archive.od.gov.ua/wp-content/old-files/EL_ARH/F/0037_13_DAOO.djvu) |
 | Archive project page | [DAOO “METRIKA” project](https://archive.od.gov.ua/main/elektronnyj-arhiv-fondy-opysy-dokumenty/proekt-metpyka-metrychni-knygy-on-lajn/) |
-| Transcription | [Inventory CSV](inventory/0037_13_DAOO.csv) |
-| Processing ledger | [Frame progress CSV](inventory/0037_13_DAOO-progress.csv) |
+| Transcription | [Inventory CSV](0037_13_DAOO.csv) |
+| Processing ledger | [Frame progress CSV](0037_13_DAOO-progress.csv) |
 | Scan length | 103 frames |
 | Transcription status | Initial transcription complete: 103/103 frames; 1,256 inventory entries. Rows and frames marked `needs_review` still require human review. |
 
@@ -43,8 +43,8 @@ When proposing a correction, include the CSV row or case number, DjVu frame, pri
 | Фонд / опис | 37 / 13 |
 | Оригінальний скан | [Завантажити DjVu-файл із сайту ДАОО](https://archive.od.gov.ua/wp-content/old-files/EL_ARH/F/0037_13_DAOO.djvu) |
 | Сторінка архівного проєкту | [Проєкт ДАОО «МЕТРИКА»](https://archive.od.gov.ua/main/elektronnyj-arhiv-fondy-opysy-dokumenty/proekt-metpyka-metrychni-knygy-on-lajn/) |
-| Транскрипція | [CSV опису](inventory/0037_13_DAOO.csv) |
-| Журнал обробки | [CSV прогресу за кадрами](inventory/0037_13_DAOO-progress.csv) |
+| Транскрипція | [CSV опису](0037_13_DAOO.csv) |
+| Журнал обробки | [CSV прогресу за кадрами](0037_13_DAOO-progress.csv) |
 | Обсяг скану | 103 кадри |
 | Статус | Первинну транскрипцію завершено: 103/103 кадри, 1 256 позицій опису. Рядки й кадри зі статусом `needs_review` ще потребують перевірки людиною. |
 
@@ -55,7 +55,7 @@ When proposing a correction, include the CSV row or case number, DjVu frame, pri
 
 [Справи з транскрипціями](records/) · [Опис на сайті ДАОО](https://archive.od.gov.ua/main/elektronnyj-arhiv-fondy-opysy-dokumenty/proekt-metpyka-metrychni-knygy-on-lajn/metryka-fond-37/fond-37-opys-13/)
 
-Номер справи відкриває її папку. Посилання «Зведення» веде до покажчиків і кількості записів за роками. Фонд 37, опис 13. Назви, роки й кількість аркушів наведено за [транскрипцією архівного опису](inventory/0037_13_DAOO.csv). Позначка `[?]` відтворює невпевнене прочитання номера в транскрипції.
+Номер справи відкриває її папку. Посилання «Зведення» веде до покажчиків і кількості записів за роками. Фонд 37, опис 13. Назви, роки й кількість аркушів наведено за [транскрипцією архівного опису](0037_13_DAOO.csv). Позначка `[?]` відтворює невпевнене прочитання номера в транскрипції.
 
 Сторінки вказано за PDF каталогу ДАОО «Зведений каталог метричних книг» (вип. І, 2011). Тире означає, що сторінку або посилання на скан не знайдено.
 
